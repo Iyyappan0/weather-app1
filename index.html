@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App 🌦️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <h1>Weather-App 🌤️</h1>
+      <div class="timeArea">
+        <div id="smallTime">--:--</div>
+        <div id="dateHighlight">--</div>
+      </div>
+    </header>
+
+    <section class="searchBox">
+      <input type="text" id="cityInput" placeholder="Enter city name" autocomplete="off" />
+      <div id="suggestions" class="hidden"></div>
+      <div class="controls">
+        <button id="searchBtn">🔍 Search</button>
+        <button id="geoBtn">📍 My Location</button>
+      </div>
+    </section>
+
+    <div id="loader" class="loader hidden" aria-hidden="true"></div>
+
+    <section class="alertBar hidden" id="alertBar" role="status" aria-live="polite">
+      <span id="alertText"></span>
+      <button id="dismissAlert" title="Dismiss">✖</button>
+    </section>
+
+    <main>
+      <article class="weatherCard hidden" id="weatherCard" aria-hidden="true">
+        <div class="cityRow">
+          <h2 id="cityName">-</h2>
+          <img id="weatherIcon" src="" alt="Weather icon" />
+        </div>
+
+        <div class="tempRow">
+          <div class="tempBig">
+            <div id="temperature">--°C</div>
+            <div id="feelsLike">Feels like --°C</div>
+          </div>
+          <div class="meta">
+            <div id="description">-</div>
+            <div class="metaGrid">
+              <div>💧 Humidity: <span id="humidity">--</span>%</div>
+              <div>💨 Wind: <span id="wind">--</span> m/s</div>
+              <div>🌞 UV: <span id="uv">--</span></div>
+              <div>🌡️ Pressure: <span id="pressure">--</span> hPa</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <section class="forecastCardContainer hidden" id="forecastContainer" aria-hidden="true"></section>
+    </main>
+
+    <footer class="footer">
+      <p>Created by Iyyappan 😎</p>
+    </footer>
+  </div>
+
+  <div id="backgroundEffects" aria-hidden="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
